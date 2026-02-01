@@ -1,0 +1,9 @@
+
+{
+  "name": "CropNex Agro - Premium Agricultural Solutions",
+  "description": "A sophisticated agro-based platform for CropNex Agro Private Limited, focusing on quality control, FSSAI compliance, and supply chain excellence in the agricultural sector. Features an AI-powered agro-assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
